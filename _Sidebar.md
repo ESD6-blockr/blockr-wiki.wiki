@@ -1,7 +1,7 @@
 ### Blockr
 * [[Overview]]
 * [[Old Project (Bluckr)]]
-  * [[Overview]]
+  * [[Overview]](bluckr_overview)
   * [[Architecture]]
 * [[Development]]
   * [[Git flow]]
