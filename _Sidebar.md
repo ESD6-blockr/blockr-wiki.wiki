@@ -1,4 +1,4 @@
-### Blockr
+### Blockr wiki
 * [[Overview]]
 * [[Old Project (Bluckr)]]
   * [Overview](bluckr_overview)
@@ -7,3 +7,7 @@
 * [[Development]]
   * [[Git flow]]
   * Coding conventions
+    * General
+    * Typescript
+    * Java
+    * .NET
