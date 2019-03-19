@@ -6,4 +6,4 @@
   * [Components](bluckr_components)
 * [[Development]]
   * [[Git flow]]
-  * [Coding conventions]
+  * Coding conventions
