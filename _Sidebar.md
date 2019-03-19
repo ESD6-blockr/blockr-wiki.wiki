@@ -1,6 +1,3 @@
-# Home
-[Home](Home)
-
 # Old Project (Bluckr)
 [Overview](Bluckr_Overview)
 
