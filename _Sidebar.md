@@ -8,6 +8,5 @@
 
 # Blockr
 [Overview](Overview)
-
 ## Development
 [[Coding Conventions]]
