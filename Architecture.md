@@ -1,2 +1,3 @@
-Welcome to the blockr-wiki wiki!
-![Architecture diagram](https://i.imgur.com/GxvyY9P.png)
+This page describes the existing Blockr architecture before any refactoring.
+
+![Architecture diagram](https://i.imgur.com/i80obfZ.png)
