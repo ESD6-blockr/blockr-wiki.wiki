@@ -3,4 +3,4 @@
 
 # Old Project
 [Overview](Old Project Overview)
-[Architecture](Old Project Architecture)
+[Architecture](Architecture_old)
