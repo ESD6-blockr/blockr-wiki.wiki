@@ -1,1 +1,0 @@
-Blockr is a blockchain
