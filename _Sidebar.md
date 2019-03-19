@@ -2,5 +2,5 @@
 [Home](Home)
 
 # Old Project
-[Overview](Old Project Overview)
-[Architecture](Architecture_old)
+[Overview](Bluckr_Overview)
+[Architecture](Bluckr_Architecture)
