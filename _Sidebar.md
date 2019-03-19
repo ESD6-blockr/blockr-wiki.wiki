@@ -5,8 +5,7 @@
   * [Components](bluckr_components)
 * [[Development]]
   * [[Git flow]]
-  * Coding conventions
-    * General
-    * Typescript
-    * Java
-    * .NET
+  * [[Coding conventions]]
+    * [[Typescript]]
+    * [[Java]]
+    * [[.NET]]
