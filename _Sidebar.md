@@ -2,7 +2,8 @@
 * [[Overview]]
 * [[Old Project (Bluckr)]]
   * [Overview](bluckr_overview)
-  * [[Architecture]]
+  * [Architecture](bluckr_architecture)
+  * [Components](bluckr_components)
 * [[Development]]
   * [[Git flow]]
   * [[Coding conventions]]
