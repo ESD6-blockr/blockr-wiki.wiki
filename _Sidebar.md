@@ -1,11 +1,8 @@
-# Old Project (Bluckr)
-[Overview](Bluckr_Overview)
-
-[Architecture](Bluckr_Architecture)
-
-# Blockr
-[Overview](Overview)
-
-# Development
-[[Development Overview]]
-[[Coding Conventions]]
+### Blockr
+* [[Overview]]
+* [[Old Project (Bluckr)]]
+  * [[Overview]]
+  * [[Architecture]]
+* [[Development]]
+  * [[Git flow]]
+  * [[Coding conventions]]
