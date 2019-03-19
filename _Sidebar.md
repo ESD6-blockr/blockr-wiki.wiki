@@ -2,5 +2,5 @@
 [Home](Home)
 
 # Old Project
-[Overview](Old-Project Overview)
-[Architecture](Old-Project Architecture)
+[Overview](Old Project Overview)
+[Architecture](Old Project Architecture)
