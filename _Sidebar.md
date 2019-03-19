@@ -1,5 +1,4 @@
 ### Blockr wiki
-* [[Overview]]
 * [[Old Project (Bluckr)]]
   * [Overview](bluckr_overview)
   * [Architecture](bluckr_architecture)
