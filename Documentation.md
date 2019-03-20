@@ -24,6 +24,9 @@ Api is non-functional, documentation is obsolete.
 ### [Software Ontwikkelings Straat Documentatie](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Documentation is obsolete, new documentation is being made [here](https://github.com/ESD6-blockr/blockr-wiki/wiki/Development).
 
+### [Uitleg POS Consensus Model](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+//Todo
+
 ## Bluckur Wiki
 ### [Netwerk](https://github.com/Bluckur/bluckur-wiki/wiki/Netwerk)
 Elaboration about how the sending and recieving within Bluckur. If be useful to reference when problems arise.
