@@ -1,3 +1,5 @@
+The original context was written in Dutch, here is the untranslated version:
+
 De afdeling JTech binnen Ordina is op zoek naar een betaalmiddel waarbij medewerkers
 beloond worden voor het bezoeken van evenementen en het bijhouden van hun kennis. Het
 idee is om een eigen cryptovaluta te ontwikkelen waarbij middels een blockchain munten
