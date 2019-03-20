@@ -1,30 +1,30 @@
-The old blockr project has some documentation, all files can be found [here](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR). However most documentation is outdated and not useful anymore.
+The old blockr project has some documentation, all files can be found [here](https://github.com/ESD6-blockr/blockr-wiki/tree/master/Archived%20Documentation). However most documentation is outdated and not useful anymore.
 The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
 ## Loose documents
-### [Casus Blocker O&O](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Casus Blocker O&O](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Casus%20Blockr%20O%26O.pdf)
 General description of the assignment written by Jeffrey. Document where the project was divided on. Up to date but not very detailed.
 
-### [Domain Beschrijvingen Blockr](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Domain Beschrijvingen Blockr](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Domain%20Beschrijvingen%20Blockr.pdf)
 Out of date descriptions of objects used within the blockr validator. Not a lot of usefull data. Comments have been added where the information isn't correct.
 This document can be made obsolete by making use of TypeDocs during the refactor.
 
-### [Ordina Opdracht Handleiding](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Ordina Opdracht Handleiding](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Ordina%20Opdracht%20Handleiding.pdf)
 Old 'blokboek' of the project. As side from chapter 1 'de casus' no useful information. The casus is a more expanded version of the document 'Casus Blocker O&O'.
 
-### [Rest Endpoint Documentation “De Quizapp”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Rest Endpoint Documentation “De Quizapp”](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Rest%20Endpoint%20Documentation%20De%20QuizApp.pdf)
 Api is non-functional, documentation is obsolete.
 
-### [Rest Endpoint Documentation “Explorer”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Rest Endpoint Documentation “Explorer”](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Rest%20Endpoint%20Documentation%20Explorer.pdf)
 Api is non-functional, documentation is obsolete.
 
-### [Rest Endpoint Documenation “Shop”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Rest Endpoint Documenation “Shop”](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Rest%20Endpoint%20Documentation%20Shop.pdf)
 Api is non-functional, documentation is obsolete.
 
 ### [Software Ontwikkelings Straat Documentatie](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Documentation is obsolete, new documentation is being made [here](https://github.com/ESD6-blockr/blockr-wiki/wiki/Development).
 
-### [Uitleg POS Consensus Model](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
+### [Uitleg POS Consensus Model](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Uitleg%20POS%20Consensus%20Model.pdf)
 Document explains how the POS Consensus Model is structured however the code shown does not exist anymore.
 
 ## Bluckur Wiki
