@@ -17,4 +17,4 @@ This page describes the architecture existing Bluckr application.
 
 ## Irrelevant architecture components
 - Explorer, API for transactions and blocks. Not functioning and will be replaced by a new endpoints.
-- Shop, 
+- Shop, Angular web-application for a shop where employees can spend coins earned by mining. The shop is not functioning and will not be replaced because it is no longer relevant to the assignment.
