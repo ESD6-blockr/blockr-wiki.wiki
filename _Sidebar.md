@@ -3,7 +3,7 @@
   * [Overview](bluckr_overview)
   * [Architecture](bluckr_architecture)
   * [Components](bluckr_components)
-  * [Documentation](bluckr_documents)
+  * [Documentation](bluckr_documentation)
 * [[Development]]
   * [[Git flow]]
   * [[Coding conventions]]
