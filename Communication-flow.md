@@ -10,6 +10,11 @@ This page describes the communication between components for the existing Blucku
    * Main-validators, responsible for validating the blockchain, transactions and deciding the winning block via proof-of-stake. LevelDB is used to fetch the blockchain, blocks and state. Also used for adding/updating/deleting blocks and state.
 - Models, contains a block, blockHeader, state and transaction models which are used by the validators.
 
-## Transaction flow
+## Communication flow
+
+### Blockchain startup flow
+![Startup flowchart](https://i.imgur.com/C3ENVTy.png)
+
+### Transaction flow
 
 *Add transaction sequence diagram*
