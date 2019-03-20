@@ -1,8 +1,10 @@
 The old blockr project has some documentation, all files can be found [here](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR). However most documentation is outdated and not useful anymore.
 The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
-## Losse documenten
+## Loose documents
 ### Casus Blocker O&O
+General description of the assignment written by 
+
 Algemene beschijving van de opdracht geschreven door Jeffrey. Document waar de groepen hun opdracht op gekozen hebben. Up to date maar zeer bekopt.
 
 ### Domain Beschrijvingen Blockr
