@@ -3,39 +3,36 @@ The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
 ## Loose documents
 ### Casus Blocker O&O
-General description of the assignment written by 
-
-Algemene beschijving van de opdracht geschreven door Jeffrey. Document waar de groepen hun opdracht op gekozen hebben. Up to date maar zeer bekopt.
+General description of the assignment written by Jeffrey. Document where the project was divided on. Up to date but not very detailed.
 
 ### Domain Beschrijvingen Blockr
-Zijn de verouderde beschrijvingen van de objecten gebruikt in blockr validator. Niet echt veel nuttige info uit te halen. 
-Zijn comments toegevoegd waar de info niet klopt.
-Bij de refactor dit bestand overbodig maken door gebruik te maken van TypeDocs en deze documentatie autogeneraten.
+Out of date descriptions of objects used within the blockr validator. Not a lot of usefull data. Comments have been added where the information isn't correct.
+This document can be made obsolete by making use of TypeDocs during the refactor.
 
 ### Ordina Opdracht Handleiding
-(Verouderde) blokboek van de proftaak, buiten hoofdstuk 1 “de casus” geen zinnige informatie. De casus is een wat uitgebreidere versie van het document “Casus Blocker O&O”.
+Old 'blokboek' of the project. As side from chapter 1 'de casus' no useful information. The casus is a more expanded version of the document 'Casus Blocker O&O'.
 
 ### Rest Endpoint Documentation “De Quizapp”
-Api werkt totaal niet, volledige rewrite
+Api is non-functional, documentation is obsolete.
 
 ### Rest Endpoint Documentation “Explorer”
-Api werkt totaal niet, volledige rewrite
+Api is non-functional, documentation is obsolete.
 
 ### Rest Endpoint Documenation “Shop”
-Api werkt totaal niet, volledige rewrite
+Api is non-functional, documentation is obsolete.
 
 ### Software Ontwikkelings Straat Documentatie
-In verband met onvolledige documentatie wordt dit ook volledig opnieuw opgezet.
+Documentation is obsolete, new documentation is being made [here](https://github.com/ESD6-blockr/blockr-wiki/wiki/Development).
 
 ## Bluckur Wiki
 ### [Netwerk](https://github.com/Bluckur/bluckur-wiki/wiki/Netwerk)
-Uitleg over hoe het senden en recieven van Bluckur werkt, eventueel wel handig om wat eigenaardigheden te vinden.
+Elaboration about how the sending and recieving within Bluckur. If be useful to reference when problems arise.
 
 ### [Shop Process Flow](https://github.com/Bluckur/bluckur-wiki/wiki/Shop-Process-Flow)
-Meer info over de Shop api, eventueel nuttig bij een rebuild.
+More information about the non-functional Shop Api, might be useful as a reference during a rebuild.
 
 ### [Shop REST Documentation](https://github.com/Bluckur/bluckur-wiki/wiki/Shop-REST-Documentation)
-Meer info over de Shop api, eventueel nuttig bij een rebuild.
+More information about the non-functional Shop Api, might be useful as a reference during a rebuild.
 
 
 
