@@ -1,4 +1,4 @@
-This page describes the architecture existing Bluckr application.
+This page describes the architecture of the existing Bluckr application.
 
 ## Current architecture
 ![Architecture diagram](https://i.imgur.com/i80obfZ.png)
