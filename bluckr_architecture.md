@@ -10,9 +10,10 @@ This page describes the existing architecture before any refactoring took place.
 - Backup-validator, a central validator that saves validation data (transactions, wallets, blocks) in MongoDB. 
 - Main-validators, responsible for validating the blockchain, transactions and deciding the winning block via proof-of-stake.
 - Models, contains a block, blockHeader, state and transaction models which are used by the validators.
-- Wallet,
 
+### Additional components
 - Quiz,
+- Wallet,
 
 ## Irrelevant architecture components
 - Explorer,
