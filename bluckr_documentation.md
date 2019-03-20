@@ -1,4 +1,5 @@
 The old blockr project has some documentation, all files can be found [here](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR). However most documentation is outdated and not useful anymore.
+The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
 ## Losse documenten
 ### Casus Blocker O&O
