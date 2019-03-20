@@ -4,6 +4,7 @@
   * [Architecture](bluckr_architecture)
   * [Components](bluckr_components)
 * [[Development]]
+  * [[Scrum]]
   * [[Git flow]]
   * [[Coding conventions]]
     * [[Typescript]]
