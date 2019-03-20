@@ -1,5 +1,5 @@
 ## Most important!
-* All `functions`, `class members`, `parameters` and `methods` must return an **explicit** value.
+* All `functions`, `class members`, `parameters` and `methods` must be defined **explicit**.
 > Reason: To ensure type safeness and all other conventions.
 
 <details><summary>Example</summary>
