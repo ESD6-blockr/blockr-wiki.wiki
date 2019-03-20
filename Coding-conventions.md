@@ -1,4 +1,4 @@
-# Styling Rules
+# Coding Rules
 
 *NOTE: All examples follow the `C#` styling rules and do not reflect the project.*
 
@@ -48,7 +48,7 @@ IEnumerable<Guid> addAccessorIds = siteAccessors
 </details>
 
 ### Class rules
-Class members are in the following order: fields, constructors, properties, methods (public -> protected -> private)
+- Class members are in the following order: fields, constructors, properties, methods (public -> protected -> private)
 
 <details><summary>Example</summary>
 <p>
@@ -77,3 +77,80 @@ class Foo
 ```
 </p>
 </details>
+
+- General purpose or real generic class which is the basis for other classes should be an abstract class.
+- Classes should be as small as possible following the SOLID principles. This is applicable to interfaces and methods as well.
+
+### If/ Else statements
+
+- if blocks always start and end with curly brackets (one-liners too).
+- Nested if statements are forbidden. To circumvent the issue, use another method or early return from the method (if possible).
+
+<details><summary>Example</summary>
+<p>
+
+```csharp
+// Must be avoided
+if (<condition>)
+{
+    if (<condition2>)
+    {
+        DoSomething(); 
+    }
+}
+ 
+// Instead use additional method
+if (<condition>)
+{
+    CheckAndDoSomething();
+}
+```
+</p></details>
+
+- Nested ternary statements are not forbidden, but rare and used only in specific situations (e.g.  LINQ Expression/ Streams).
+- ELSE block should be avoided whenever possible, use logic inversion or early return instead.
+
+<details><summary>Example</summary>
+<p>
+
+```csharp
+// Should be avoided
+if (<condition>)
+{
+    DoSomething();
+}
+else
+{
+    DoSomethingElse();
+}
+ 
+// Instead use early return
+if (<condition>)
+{
+    DoSomething();
+    return;
+}
+DoSomethingElse();
+```
+</p></summary>
+
+### Unit Tests
+
+- Both success and failed/exception cases must be tested.
+- All method's execution paths must be covered and tested.
+- Each unit test consists of three elements: Arrange, Act and Assert.
+- Unit test names are composed of {Method name}_{condition
+
+<details><summary>Example</summary>
+<p>
+
+```csharp
+[Test]
+public void DoReturnTrue_does_return_true()
+{
+   // 1. Arrange
+   // 2. Act
+   // 3. Assert
+}
+```
+</p></details>
