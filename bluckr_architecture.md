@@ -1,4 +1,4 @@
-This page describes the existing architecture before any refactoring took place.
+This page describes the architecture existing Bluckr application.
 
 ## Current architecture
 ![Architecture diagram](https://i.imgur.com/i80obfZ.png)
@@ -12,8 +12,8 @@ This page describes the existing architecture before any refactoring took place.
 - Models, contains a block, blockHeader, state and transaction models which are used by the validators.
 
 ### Additional components
-- Quiz,
-- Wallet,
+- Quiz, REST API for retrieving questions that reward experience points to employees. This API will be rewritten in .NET Core to improve speeds and reliability in a Docker environment.
+- Wallet, mobile applications (iOS/Android) that allow employees to manage their wallets. These are not functioning and will be replaced by a new wallet application.
 
 ## Irrelevant architecture components
 - Explorer,
