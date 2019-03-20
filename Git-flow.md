@@ -20,6 +20,8 @@ Branches must follow the following naming strategy:
   example: `release/0.0.1`
 - hotfix: `hotfix/("jira_ticket_key")-"short_bug_name"`
   example: `hotfix/(BLO-01)-fix-nullrefrence`
+- bug: `bug/"("jira_ticket_key")-"short_bug_name"`
+  example: `bug/(BLO-01)-fix-bug`
 
 ## Pull requests
 
