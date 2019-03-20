@@ -146,7 +146,7 @@ DoSomethingElse();
 
 ```csharp
 [Test]
-public void DoReturnTrue_does_return_true()
+public void Return_true_should_return_true()
 {
    // 1. Arrange
    // 2. Act
