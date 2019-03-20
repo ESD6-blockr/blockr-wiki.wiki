@@ -1,4 +1,35 @@
-### Variable and Function
+## Most important!
+* All `functions`, `class members`, `parameters` and `methods` must return an **explicit** value.
+> Reason: To ensure type safeness and all other conventions.
+
+<details><summary>Example</summary>
+<p>
+
+**Bad**
+```ts
+function func(): any {}
+```
+```ts
+class Foo {
+    Bar: any;
+    bar(): any {}
+    zoo(param: any) {}
+}
+```
+**Good**
+```ts
+function func(): string {}
+```
+```ts
+class Foo {
+    Bar: string;
+    bar(): string {}
+    zoo(param: string) {}
+}
+```
+</p></details>
+
+## Variable and Function
 * Use `camelCase` for variable and function names
 > Reason: Conventional JavaScript
 
@@ -52,6 +83,28 @@ class Foo {
 class Foo {
     bar: number;
     baz() { }
+}
+```
+</p></details>
+
+* Class methods begin with `_` when private.
+> Reason: Clear difference between public and private
+
+<details><summary>Example</summary>
+<p>
+
+**Bad**
+```ts
+class Foo {
+    public() {}
+    private() {}
+}
+```
+**Good**
+```ts
+class Foo {
+    public() {}
+    _private() {}
 }
 ```
 </p></details>
