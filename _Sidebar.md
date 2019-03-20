@@ -3,7 +3,7 @@
   * [Overview](bluckr_overview)
   * [Architecture](https://github.com/ESD6-blockr/blockr-wiki/wiki/Bluckr-Architecture)
   * [Components](https://github.com/ESD6-blockr/blockr-wiki/wiki/Communication-between-components)
-  * [Documentation](bluckr_documentation)
+  * [Documentation](https://github.com/ESD6-blockr/blockr-wiki/wiki/Documentation)
 * [[Development]]
   * [[Git flow]]
   * [[Coding conventions]]
