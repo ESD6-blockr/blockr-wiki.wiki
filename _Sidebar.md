@@ -7,6 +7,6 @@
 * [[Development]]
   * [[Git flow]]
   * [[Coding conventions]]
-    * [[Typescript]]
+    * [[TypeScript]]
     * [[Java]]
     * [[.NET]]
