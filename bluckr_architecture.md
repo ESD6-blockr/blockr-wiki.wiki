@@ -16,5 +16,5 @@ This page describes the architecture existing Bluckr application.
 - Wallet, mobile applications (iOS/Android) that allow employees to manage their wallets. These are not functioning and will be replaced by a new wallet application.
 
 ## Irrelevant architecture components
-- Explorer,
+- Explorer, API for transactions and blocks. Not functioning and will be replaced by a new endpoints.
 - Shop, 
