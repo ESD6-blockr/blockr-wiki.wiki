@@ -4,7 +4,7 @@
   * [Architecture](bluckr_architecture)
   * [Components](bluckr_components)
 * [[Development]]
-  * [[Scrum]]
+  * [[Sprint planning meeting]]
   * [[Git flow]]
   * [[Coding conventions]]
     * [[Typescript]]
