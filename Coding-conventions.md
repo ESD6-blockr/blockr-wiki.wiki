@@ -1,6 +1,6 @@
 # Styling Rules
 
-NOTE: 
+*NOTE: All examples follow the `C#` styling rules and do not reflect the project.*
 
 ### General rules
 
