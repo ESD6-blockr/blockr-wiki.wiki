@@ -2,26 +2,26 @@ The old blockr project has some documentation, all files can be found [here](htt
 The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
 ## Loose documents
-### Casus Blocker O&O
+### [Casus Blocker O&O](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 General description of the assignment written by Jeffrey. Document where the project was divided on. Up to date but not very detailed.
 
-### Domain Beschrijvingen Blockr
+### [Domain Beschrijvingen Blockr](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Out of date descriptions of objects used within the blockr validator. Not a lot of usefull data. Comments have been added where the information isn't correct.
 This document can be made obsolete by making use of TypeDocs during the refactor.
 
-### Ordina Opdracht Handleiding
+### [Ordina Opdracht Handleiding](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Old 'blokboek' of the project. As side from chapter 1 'de casus' no useful information. The casus is a more expanded version of the document 'Casus Blocker O&O'.
 
-### Rest Endpoint Documentation “De Quizapp”
+### [Rest Endpoint Documentation “De Quizapp”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Api is non-functional, documentation is obsolete.
 
-### Rest Endpoint Documentation “Explorer”
+### [Rest Endpoint Documentation “Explorer”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Api is non-functional, documentation is obsolete.
 
-### Rest Endpoint Documenation “Shop”
+### [Rest Endpoint Documenation “Shop”](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Api is non-functional, documentation is obsolete.
 
-### Software Ontwikkelings Straat Documentatie
+### [Software Ontwikkelings Straat Documentatie](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
 Documentation is obsolete, new documentation is being made [here](https://github.com/ESD6-blockr/blockr-wiki/wiki/Development).
 
 ## Bluckur Wiki
