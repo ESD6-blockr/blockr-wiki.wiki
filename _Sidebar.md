@@ -2,7 +2,7 @@
 * [[Old Project (Bluckr)]]
   * [Overview](bluckr_overview)
   * [Architecture](bluckr_architecture)
-  * [Components](bluckr_components)
+  * [Components]("Communication between components")
   * [Documentation](bluckr_documentation)
 * [[Development]]
   * [[Git flow]]
