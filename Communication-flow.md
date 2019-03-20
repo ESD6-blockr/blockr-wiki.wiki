@@ -1,4 +1,4 @@
-This page describes the communication between components for the existing Bluckr blockchain.
+This page describes the communication between components for the existing Bluckur blockchain.
 
 ## Current communication architecture
 ![Architecture diagram](https://i.imgur.com/i80obfZ.png)
