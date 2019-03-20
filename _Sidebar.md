@@ -2,7 +2,7 @@
 * [[Old Project (Bluckr)]]
   * [Overview](bluckr_overview)
   * [Architecture](bluckr_architecture)
-  * [Components]("Communication between components")
+  * [Components](https://github.com/ESD6-blockr/blockr-wiki/wiki/Communication-between-components)
   * [Documentation](bluckr_documentation)
 * [[Development]]
   * [[Git flow]]
