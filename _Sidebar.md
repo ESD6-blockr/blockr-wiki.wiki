@@ -1,4 +1,6 @@
 ### Blockr wiki
+* [[Context]]
+  * [Details](https://github.com/ESD6-blockr/blockr-wiki/wiki/Bluckur-Overview)
 * [[Old Project (Bluckur)]]
   * [Overview](https://github.com/ESD6-blockr/blockr-wiki/wiki/Bluckur-Overview)
   * [Architecture](https://github.com/ESD6-blockr/blockr-wiki/wiki/Bluckur-Architecture)
