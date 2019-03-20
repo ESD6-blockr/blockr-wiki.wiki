@@ -25,7 +25,7 @@ Api is non-functional, documentation is obsolete.
 Documentation is obsolete, new documentation is being made [here](https://github.com/ESD6-blockr/blockr-wiki/wiki/Development).
 
 ### [Uitleg POS Consensus Model](https://drive.google.com/open?id=1e2gBPSZxneSWs_nJiC2t7py9K-QPHgNR)
-//Todo
+Document explains how the POS Consensus Model is structured however the code shown does not exist anymore.
 
 ## Bluckur Wiki
 ### [Netwerk](https://github.com/Bluckur/bluckur-wiki/wiki/Netwerk)
