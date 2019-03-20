@@ -13,7 +13,7 @@ This page describes the communication between components for the existing Blucku
 ## Communication flow
 
 ### Blockchain startup flow
-![Startup flowchart](https://drive.google.com/open?id=1X8NX5lti9RBGumTtMK5ZcbkIvXTQfUxO)
+![Startup flowchart](https://drive.google.com/uc?export=view&id=1X8NX5lti9RBGumTtMK5ZcbkIvXTQfUxO)
 
 ### Transaction flow
 
