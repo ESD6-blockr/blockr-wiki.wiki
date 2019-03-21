@@ -1,4 +1,4 @@
-*NOTE: All examples follow the `C#` styling rules and do not reflect the project.*
+*NOTE: All examples are written in `C#` and do not reflect the styling rules of any project.*
 
 ### General rules
 
