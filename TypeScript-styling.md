@@ -338,6 +338,7 @@ type Foo = number | { someProperty: number }
 
 <details><summary>Example</summary>
 <p>
+
 ```
 interface Foo {
   foo: string;
