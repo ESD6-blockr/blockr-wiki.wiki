@@ -117,20 +117,20 @@ class Foo {
 * Use `camelCase` for members.
 > Reason: Similar to class
 
-* **Don't** prefix with `I`
-> Reason: Unconventional. `lib.d.ts` defines important interfaces without an `I` (e.g. Window, Document etc).
+* Prefix with `I`
+> Reason: Clearly identifies that it IS an interface, and clearly distinguishes between an interface and an implementation.
 
 <details><summary>Example</summary>
 <p>
 
 **Bad**
 ```ts
-interface IFoo {
+interface Foo {
 }
 ```
 **Good**
 ```ts
-interface Foo {
+interface IFoo {
 }
 ```
 </p></details>
