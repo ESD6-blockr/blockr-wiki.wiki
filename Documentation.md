@@ -10,7 +10,7 @@ Out of date descriptions of objects used within the blockr validator. Not a lot 
 This document can be made obsolete by making use of TypeDocs during the refactor.
 
 ### [Ordina Opdracht Handleiding](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Ordina%20Opdracht%20Handleiding.pdf)
-Old 'blokboek' of the project. As side from chapter 1 'de casus' no useful information. The casus is a more expanded version of the document 'Casus Blocker O&O'.
+Old 'blokboek' of the project. Contains no useful information except chapter 1 'de casus'. The casus is a more expanded version of the document 'Casus Blocker O&O'.
 
 ### [Rest Endpoint Documentation “De Quizapp”](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Rest%20Endpoint%20Documentation%20De%20QuizApp.pdf)
 Api is non-functional, documentation is obsolete.
