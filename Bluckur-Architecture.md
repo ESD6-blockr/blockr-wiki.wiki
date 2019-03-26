@@ -1,7 +1,7 @@
 This page describes the architecture of the existing Bluckur application.
 
 ## Current architecture
-![Architecture diagram](https://i.imgur.com/i80obfZ.png)
+![Architecture diagram](https://i.imgur.com/qcTyZBe.png)
 
 ## Relevant architecture components
 
