@@ -1,7 +1,7 @@
 The old blockr project has some documentation, all files can be found [here](https://github.com/ESD6-blockr/blockr-wiki/tree/master/Archived%20Documentation). However most documentation is outdated and not useful anymore.
 The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 
-## Loose documents
+## Old documents
 ### [Casus Blocker O&O](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Casus%20Blockr%20O%26O.pdf)
 General description of the assignment written by Jeffrey. Document where the project was divided on. Up to date but not very detailed.
 
