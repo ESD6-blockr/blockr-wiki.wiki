@@ -1,7 +1,7 @@
 This page describes the communication between components for the existing Bluckur blockchain.
 
 ## Current communication architecture
-![Architecture diagram](https://i.imgur.com/i80obfZ.png)
+![Architecture diagram](https://i.imgur.com/qcTyZBe.png)
 
 ### Main communication between components
 - P2P (peer-to-peer), this is a central registry that connects peers (in this case the validators) with each other.
