@@ -11,6 +11,7 @@ This page describes the architecture of the existing Bluckur application.
    * Backup-validator, a central validator that saves validated data (transactions, wallets, blocks) in MongoDB. Requires isBackup variables to be set to true. Maximum of one active backup-validator.
    * Main-validators, responsible for validating the blockchain, transactions and deciding the winning block via proof-of-stake. LevelDB is used to fetch the blockchain, blocks and state. Also used for adding/updating/deleting blocks and state.
 - Models, contains a block, blockHeader, state and transaction models which are used by the validators.
+- Database, picks which database will be used based on the isBackup boolean.
 
 ### Additional components
 - Quiz, REST API for retrieving questions that reward experience points to employees. This API will be rewritten in .NET Core to improve speeds and reliability in a Docker environment.
