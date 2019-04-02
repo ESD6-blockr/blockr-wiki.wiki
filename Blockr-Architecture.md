@@ -4,7 +4,7 @@ This page describes the revised architecture for the Blockr blockchain.
 ![Architecture diagram](https://i.imgur.com/Jt9eEvE.png)
 
 ### Components
-- Data-access layer -> typescript
-- Validator -> typescript
-- P2P - Behouden + kleine aanpassingen + database toevoegen i.p.v. in memory
-- Models -> typescript
+- Data-access layer, will be converted to TypeScript.
+- Validator, will be converted to TypeScript.
+- P2P - Small changes to node connection checks to reduce load and use database instead of in-memory.
+- Models, will be converted to TypeScript.
