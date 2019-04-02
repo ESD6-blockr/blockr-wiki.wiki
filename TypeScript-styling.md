@@ -87,28 +87,6 @@ class Foo {
 ```
 </p></details>
 
-* Class methods begin with `_` when private.
-> Reason: Clear difference between public and private
-
-<details><summary>Example</summary>
-<p>
-
-**Bad**
-```ts
-class Foo {
-    public() {}
-    private() {}
-}
-```
-**Good**
-```ts
-class Foo {
-    public() {}
-    _private() {}
-}
-```
-</p></details>
-
 ## Interface
 
 * Use `PascalCase` for name.
