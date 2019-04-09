@@ -1,7 +1,7 @@
 This page describes the revised architecture for the Blockr blockchain.
 
 ## Revised Architecture
-![Architecture diagram](https://i.imgur.com/w7oAEai.png)
+![Architecture diagram](https://i.imgur.com/kfI6129.png)
 
 ### Components
 - Data-access layer, will be converted to TypeScript.
