@@ -83,6 +83,12 @@ class Foo
 
 - if blocks always start and end with curly brackets (one-liners too).
 - Nested if statements are forbidden. To circumvent the issue, use another method or early return from the method (if possible).
+> By doing this, we have one less level of nested statement. This coding style is good especially when you have long if statement (imagine you need to scroll to the very bottom to know there is an else statement, not cool).
+You can further reduce the nesting if, by inverting the conditions & return early
+
+[Avoid Else, Return Early by Tim Oxley](http://blog.timoxley.com/post/47041269194/avoid-else-return-early)
+
+[StackOverflow discussion on if/else coding style](https://softwareengineering.stackexchange.com/questions/18454/should-i-return-from-a-function-early-or-use-an-if-statement)
 
 <details><summary>Example</summary>
 <p>
@@ -137,7 +143,7 @@ DoSomethingElse();
 - Both success and failed/exception cases must be tested.
 - All method's execution paths must be covered and tested.
 - Each unit test consists of three elements: Arrange, Act and Assert.
-- Unit test names are composed of {Method name}_{condition
+- Unit test names are composed of {Method name}_{condition}
 
 <details><summary>Example</summary>
 <p>
