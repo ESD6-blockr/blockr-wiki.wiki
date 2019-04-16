@@ -12,7 +12,7 @@ Below is a short example of the `Jenkins` file within a `blockr` project (includ
 
 @Library('blockr-jenkins-lib') _    // target the shared library
 
-Map sonarSettings = [               // Define settings for sonarqube
+Map sonarSettings = [               // Optional settings for sonarqube
     key: "blockr-validator",
     source: "src/",
 ]
