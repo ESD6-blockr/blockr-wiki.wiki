@@ -12,9 +12,14 @@ Below is a short example of the `Jenkins` file within a `blockr` project (includ
 
 @Library('blockr-jenkins-lib') _    // target the shared library
 
-Map sonarSettings = [               // Optional settings for sonarqube
-    key: "blockr-validator",
-    source: "src/",
+String repo = "blockr-validator"    // the name of the repository   required: yes
+String project = ""                 // the startup project (normaly used in .NET projects) required: yes (.NET)
+String solution = ""                // the project solution (normaly used in .NET projects) required: yes (.NET)
+
+Map settings = [                    // general settings used within the pipeline required: yes
+    sonar_key: "blockr-validator",  // sonar-key needed for performing sonar scans (will skip sonar if empty)
+    source_folder: "src/",          // project source folders
+    archive_folders: ["dist/"]      // folders that need to be archived after a succefull deployment/ publishment
 ]
 
 tsBuildAndPublish(sonarSettings)    // The pipeline to be executed
