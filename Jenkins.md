@@ -22,5 +22,5 @@ Map settings = [                    // general settings used within the pipeline
     archive_folders: ["dist/"]      // folders that need to be archived after a succefull deployment/ publishment
 ]
 
-tsBuildAndPublish(sonarSettings)    // The pipeline to be executed
+tsBuildAndPublish(repo, settings)    // The pipeline to be executed
 ```
