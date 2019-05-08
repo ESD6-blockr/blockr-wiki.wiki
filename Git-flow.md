@@ -14,14 +14,14 @@ A full guide describing the git-flow workflow can be found [here](https://www.at
 ## Branch naming
 
 Branches must follow the following naming strategy: 
-- feature: `feature/("jira_ticket_key")-"short-implementation-description"`
-> example: `feature/(BLO-01)-implement-logging`
+- feature: `feature/"jira_ticket_key"-"short-implementation-description"`
+> example: `feature/BLO-01-implement-logging`
 - release: `release/"release_version"`
 > example: `release/0.0.1`
-- hotfix: `hotfix/("jira_ticket_key")-"short_bug_name"`
-> example: `hotfix/(BLO-01)-fix-nullrefrence`
-- bug: `bug/"("jira_ticket_key")-"short_bug_name"`
-> example: `bug/(BLO-01)-fix-bug`
+- hotfix: `hotfix/"jira_ticket_key"-"short_bug_name"`
+> example: `hotfix/BLO-01-fix-nullrefrence`
+- bug: `bug/"jira_ticket_key"-"short_bug_name"`
+> example: `bug/BLO-01-fix-bug`
 
 ## Pull requests
 
