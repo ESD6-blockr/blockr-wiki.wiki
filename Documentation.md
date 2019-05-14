@@ -6,7 +6,7 @@ The old wiki can be found [here](https://github.com/Bluckur/bluckur-wiki).
 General description of the assignment written by Jeffrey. Document where the project was divided on. Up to date but not very detailed.
 
 ### [Domain Beschrijvingen Blockr](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Domain%20Beschrijvingen%20Blockr.pdf)
-Out of date descriptions of objects used within the blockr validator. Not a lot of usefull data. Comments have been added where the information isn't correct.
+Out of date descriptions of objects used within the blockr validator. Not a lot of useful data. Comments have been added where the information isn't correct.
 This document can be made obsolete by making use of TypeDocs during the refactor.
 
 ### [Ordina Opdracht Handleiding](https://github.com/ESD6-blockr/blockr-wiki/blob/master/Archived%20Documentation/Ordina%20Opdracht%20Handleiding.pdf)
