@@ -4,7 +4,7 @@ This page describes the revised architecture for the Blockr blockchain.
 ![Architecture diagram](https://i.imgur.com/kfI6129.png)
 
 ### Components
-- Data-access layer, will be converted to TypeScript.
+- Data-access layer, retrieves data from the MongoDB instance running with the validator. Will be converted to TypeScript.
 - Validator, will be converted to TypeScript.
 - P2P - Small changes to node connection checks to reduce load and use database instead of in-memory.
 - Public-API - API for blockchain actions (eg. create transaction) running with every validator instance. 
