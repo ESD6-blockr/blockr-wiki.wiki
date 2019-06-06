@@ -10,6 +10,4 @@
   * [[Git flow]]
   * [[Coding conventions]]
     * [[TypeScript styling]]
-    * [[Java styling]]
-    * [[.NET styling]]
   * [[Jenkins]]
