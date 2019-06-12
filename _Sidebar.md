@@ -12,3 +12,8 @@
     * [[TypeScript styling]]
   * [[Jenkins]]
 * [[Blockr Smart Contracts]]
+  * [[Creating a new smart contract]]
+  * [[Creating a new smart contract]]
+  * [[Creating a new smart contract]]
+  * [[Creating a new smart contract]]
+  * [[Creating a new smart contract]]
