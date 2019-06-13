@@ -19,3 +19,4 @@
   * [[Research]]
   * [[Typescript Smart Contract Conventions]]
   * [[Why Typescript?]]
+  * [[Get all IPFS hashes for a user]]
