@@ -6,6 +6,9 @@
   * [Documentation](https://github.com/ESD6-blockr/blockr-wiki/wiki/Documentation)
 * [[Revised Project (Blockr)]]
   * [Architecture](https://github.com/ESD6-blockr/blockr-wiki/wiki/Blockr-Architecture)
+  * [Blockr wallet](https://github.com/ESD6-blockr/blockr-wallet/wiki/)
+    * [[Authorization]](https://github.com/ESD6-blockr/blockr-wallet/wiki/Secure-Login)
+    * [[Feedback]](https://github.com/ESD6-blockr/blockr-wallet/wiki/Feedback)
   * [[Blockr Smart Contracts]]
     * [[Creating a new smart contract]]
     * [[Executing a method]]
