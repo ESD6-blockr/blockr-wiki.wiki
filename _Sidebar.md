@@ -16,7 +16,7 @@
     * [[JSON Format]]
     * [[Research]]
     * [[Typescript Smart Contract Conventions]]
-    * [[Why Typescript?]]
+    * [[Why Typescript for Smart Contracts?]]
     * [[Get all IPFS hashes for a user]]
 * [[Development]]
   * [[Git flow]]
