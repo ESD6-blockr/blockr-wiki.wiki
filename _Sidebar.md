@@ -17,7 +17,7 @@
     * [[JSON Format]]
     * [[Research]]
     * [[Typescript Smart Contract Conventions]]
-    * [[Why Typescript for Smart Contracts?]]
+    * [Why Typescript for Smart Contracts?](https://github.com/ESD6-blockr/blockr-wiki/wiki/Why-Typescript-for-Smart-Contracts)
     * [[Get all IPFS hashes for a user]]
 * [[Development]]
   * [[Git flow]]
